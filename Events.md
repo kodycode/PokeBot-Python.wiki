@@ -12,4 +12,4 @@ You can add events to the bot if you wish. I've created an events.json file wher
 
 If you have a text channel called `#pokemon`, you can receive event notifications.
 
-![](https://puu.sh/z6Clr/4a2372ed7b.png)
+![](https://puu.sh/z6CqP/379f44ad8b.png)
