@@ -35,7 +35,7 @@ To open a lootbox, simply type the `p.open` or `p.o` command and also specify th
 **l** - legendary<br>
 
 An example of this command would be:
-`p.open bronze`
+`p.open bronze` or
 `p.o b`
 
 Lootboxes also come with a **4x** shiny chance.
