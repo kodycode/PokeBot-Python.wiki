@@ -67,6 +67,8 @@ If you want to go to the next page, simply type the page number you want to go t
 
 To release a pokemon you don't want, type `!release` or `!r` along with the pokemon name you want to release. If you'd like to release more than one pokemon, you can specify a quantity after the pokemon name.
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/release.gif?raw=true)
+
 ## Profile 
 
 To see the profile of a user, type `!profile` or `!p` along with the mention of a user.
