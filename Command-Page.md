@@ -59,7 +59,7 @@ If you want to see your lootbox inventory, type:
 
 To see your pokemon inventory, type `!inventory` or `!i`. This will display the first page.
 
-If you want to go to the next page, simply type the page number you want to go to after typing the command.
+If you want to go to the next page, simply type the page number you want to go to after typing the command. For example, `!inventory 2` or `!i 2` to go to page 2.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/inventory.gif?raw=true)
 
