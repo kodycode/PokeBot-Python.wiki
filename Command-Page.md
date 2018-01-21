@@ -6,7 +6,11 @@ Every **%** or **x** value is based on the default configs.
 
 To catch a pokemon, type `!catch` or `!c`.
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch.gif?raw=true)
+
 If you make a text channel called `#legendary`, you can have trainers who've caught a legendary broadcast their catch within this text channel as they catch the pokemon.
+
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch_legendary.gif?raw=true)
 
 Same goes for ultra beasts with the text channel called `#ultra`.
 
@@ -16,9 +20,13 @@ And shiny pokemon with the text channel `#shiny`.
 
 When you get an egg, you're able to hatch it. To hatch a pokemon, type `!hatch` or `!h`. Going by the default settings, you have a **6x** chance of getting a shiny pokemon when you hatch a pokemon.
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/hatch.gif?raw=true)
+
 ## Exchanging pokemon
 
 You can exchange 5 pokemon for one with a **5x** shiny chance to be a shiny pokemon. Type `!exchange` or `!e` with the names of 5 pokemon after the command with spaces between each name.
+
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/exchange.gif?raw=true)
 
 ## Lootboxes
 
@@ -38,16 +46,22 @@ An example of this command would be:
 `!open bronze` or
 `!o b`
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/open.gif?raw=true)
+
 Lootboxes also come with a **4x** shiny chance.
 
 If you want to see your lootbox inventory, type:
 `!loot` or `!l`
+
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/loot.gif?raw=true)
 
 ## Pokemon Inventory
 
 To see your pokemon inventory, type `!inventory` or `!i`. This will display the first page.
 
 If you want to go to the next page, simply type the page number you want to go to after typing the command.
+
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/inventory.gif?raw=true)
 
 ## Releasing pokemon
 
@@ -57,10 +71,16 @@ To release a pokemon you don't want, type `!release` or `!r` along with the poke
 
 To see the profile of a user, type `!profile` or `!p` along with the mention of a user.
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/profile.gif?raw=true)
+
 ## Rankings
 
 To see top 10 rankings of trainers, type `!ranking`. By default it will rank the top 10 users with the most pokemon. It also has the option of ranking users with the most legendaries, ultra beasts, or shinies by simply entering the choices `l`, `u`, or `s` after the command.
 
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/ranking.gif?raw=true)
+
 ## Displaying gifs
 
 To display a gif, simply just type `!gif` followed by the name of the pokemon.
+
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/gifs.gif?raw=true)
