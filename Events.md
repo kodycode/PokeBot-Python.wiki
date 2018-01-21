@@ -9,3 +9,7 @@ You can add events to the bot if you wish. I've created an events.json file wher
 `cooldown_divider` - the number to divide the cooldown by. By default it's 2, so it will half the cooldown you set in your `config.json`
 
 `shiny_rate_multiplier` - The multiplier to multiply the shiny rate by
+
+If you have a text channel called `#pokemon`, you can receive event notifications.
+
+![](https://puu.sh/z6Clr/4a2372ed7b.png)
