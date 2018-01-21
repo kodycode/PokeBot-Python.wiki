@@ -2,6 +2,8 @@ You can set the command prefix to whatever you want in the configs, but for this
 
 Every **%** or **x** value is based on the default configs.
 
+If you can't see the gifs, try zooming in your browser.
+
 ## Catching pokemon
 
 To catch a pokemon, type `!catch` or `!c`.
