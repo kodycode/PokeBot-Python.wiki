@@ -18,7 +18,7 @@ When you get an egg, you're able to hatch it. To hatch a pokemon, type `!hatch` 
 
 ## Exchanging pokemon
 
-You can exchange 5 pokemon for one with a **5x** shiny chance to be a shiny pokemon. Type `p.exchange` or `p.e` with the names of 5 pokemon after the command with spaces between each name.
+You can exchange 5 pokemon for one with a **5x** shiny chance to be a shiny pokemon. Type `!exchange` or `!e` with the names of 5 pokemon after the command with spaces between each name.
 
 ## Lootboxes
 
@@ -28,20 +28,20 @@ A Silver lootbox consists of - all pokemon except ultra beasts
 A Gold lootbox consists of - all pokemon
 A Legendary lootbox consists of - only legendaries and ultra beasts
 
-To open a lootbox, simply type the `p.open` or `p.o` command and also specify the lootbox you want. You have 4 choices:<br>
+To open a lootbox, simply type the `!open` or `!o` command and also specify the lootbox you want. You have 4 choices:<br>
 **b** - bronze<br>
 **s** - silver<br>
 **g** - gold<br>
 **l** - legendary<br>
 
 An example of this command would be:
-`p.open bronze` or
-`p.o b`
+`!open bronze` or
+`!o b`
 
 Lootboxes also come with a **4x** shiny chance.
 
 If you want to see your lootbox inventory, type:
-`p.loot` or `p.l`
+`!loot` or `!l`
 
 ## Pokemon Inventory
 
