@@ -1,5 +1,7 @@
 You can set the command prefix to whatever you want in the configs, but for this page we'll just go with `!` as the command prefix.
 
+Every **%** or **x** value is based on the default configs.
+
 ## Catching pokemon
 
 To catch a pokemon, type `!catch` or `!c`.
