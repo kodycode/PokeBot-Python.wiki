@@ -1,4 +1,4 @@
-You can add events to the bot if you wish. I've created an events.json file where you can store events into. Currently I've implemented a **Happy Hour Event** where inside the events.json, you have the following parameters:
+You can add events to the bot if you wish. I've created an events.json file where you can store events into, and I've created a `pokemon_event.py` class to add code for your event. Currently I've implemented a **Happy Hour Event** where inside the events.json, you have the following parameters:
 
 `event` - if you want the event on, set this to `true`
 
