@@ -43,8 +43,8 @@ To open a lootbox, simply type the `!open` or `!o` command and also specify the 
 **l** - legendary<br>
 
 An example of this command would be:
-`!open bronze` or
-`!o b`
+`!open legendary` or
+`!o l`
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/open.gif?raw=true)
 
