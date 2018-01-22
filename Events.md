@@ -1,4 +1,4 @@
-You can add events to the bot if you wish. I've created an events.json file where you can store events into, and I've created a `pokemon_event.py` class to add code for your event. Currently I've implemented a **Happy Hour Event** where inside the events.json, you have the following parameters:
+I've created an events.json file where you can store events into, and I've created a `pokemon_event.py` file to add code for your event. Currently I've implemented a **Happy Hour Event** where inside the events.json, and its code in `pokemon_event.py` that you can follow and get the idea of. You may also have to edit `pokemon_functionality.py` depending on the scope of your event. You're given the following parameters for **Happy Hour** in events.json:
 
 `event` - if you want the event on, set this to `true`
 
@@ -13,3 +13,5 @@ You can add events to the bot if you wish. I've created an events.json file wher
 If you have a text channel called `#pokemon`, you can receive event notifications.
 
 ![](https://puu.sh/z6CqP/379f44ad8b.png)
+
+Ideally, I'd like an easy event configuration where you can just add whatever event you want in events.json and be done with, but that will have to come later.
