@@ -13,5 +13,3 @@ I've created an events.json file where you can store events into, and I've creat
 If you have a text channel called `#pokemon`, you can receive event notifications.
 
 ![](https://puu.sh/z6CqP/379f44ad8b.png)
-
-Ideally, I'd like an easy event configuration where you can just add whatever event you want in events.json and be done with, but that will have to come later.
