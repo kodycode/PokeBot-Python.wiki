@@ -2,6 +2,8 @@ I've created an events.json file where you can store events into, and I've creat
 
 This is recommended for people with knowledge of Python.
 
+If you have a text channel called `#pokemon`, you can receive the following event notifications.
+
 # Happy Hour Event
 
 I've implemented a **Happy Hour Event** which is supposed to cut down the cooldown by half (by default) and also multiply the shiny pokemon rate by an x multiplier.
@@ -15,8 +17,6 @@ I've implemented a **Happy Hour Event** which is supposed to cut down the cooldo
 `cooldown_divider` - the number to divide the cooldown by. By default it's 2, so it will half the cooldown you set in your `config.json`
 
 `shiny_rate_multiplier` - The multiplier to multiply the shiny rate by
-
-If you have a text channel called `#pokemon`, you can receive event notifications.
 
 ![](https://puu.sh/z6CqP/379f44ad8b.png)
 
