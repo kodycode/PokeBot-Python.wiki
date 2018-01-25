@@ -92,6 +92,6 @@ To see top 10 rankings of trainers, type `!ranking`. By default it will rank the
 
 ## Displaying gifs
 
-To display a gif, simply just type `!gif` followed by the name of the pokemon.
+To display a gif, simply just type `!gif` followed by the name of the pokemon. If you wanna see the shiny version of the pokemon, simply add an 's' a space after specifying the pokemon name.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/gifs.gif?raw=true)
