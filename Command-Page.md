@@ -22,6 +22,13 @@ When you get an egg, you're able to hatch it. To hatch a pokemon, type `!hatch` 
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/hatch.gif?raw=true)
 
+## Fusing pokemon
+
+If you have specific forms of a pokemon, you're able to fuse all these forms in order to obtain the original pokemon. Type `!fuse` along with the pokemon you wish to fuse all forms of.
+
+In this example, given that the trainer has all the castform-types, you can fuse them to get the original.
+![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/fuse.gif?raw=true)
+
 ## Exchanging pokemon
 
 You can exchange 5 pokemon for one with a **5x** shiny chance to be a shiny pokemon. Type `!exchange` or `!e` with the names of 5 pokemon after the command with spaces between each name.
