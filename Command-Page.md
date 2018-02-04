@@ -2,19 +2,27 @@ You can set the command prefix to whatever you want in the configs, but for this
 
 Every **%** or **x** value is based on the default configs.
 
+## Daily
+
+Type `!daily` or `!d` to get a lootbox and a daily token.
+
+## Compensation
+
+If there ever comes a day where the bot fails to perform its tasks, the bot owner can give out a compensation to the users within the server (See [config page](https://github.com/kodycode/PokeBot-Python/wiki)).
+
+On the user's part, to claim their compensation, type `!compensation.`
+
 ## Catching pokemon
 
 To catch a pokemon, type `!catch` or `!c`.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch.gif?raw=true)
 
-If you make a text channel called `#legendary`, you can have trainers who've caught a legendary broadcast their catch within this text channel as they catch the pokemon.
+If you make a text channel called `#special`, you can have trainers who've caught a legendary or ultra beast broadcast their catch within this text channel as they catch the pokemon.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch_legendary.gif?raw=true)
 
-Same goes for ultra beasts with the text channel called `#ultra`.
-
-And shiny pokemon with the text channel `#shiny`.
+With shiny pokemon, create a text channel called `#shiny`.
 
 ## Hatching pokemon
 
