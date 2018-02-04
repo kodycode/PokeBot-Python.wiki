@@ -4,6 +4,22 @@ In the config_template.json, you're given variables you can set up.
 
 `token` - Discord bot token to input
 
+`admin_list` - Contains user id's to have access to admin commands
+
+`compensation_list` - Contains what compensations to give to user in either pokemon or lootbox form
+
+`compensation` - If true, compensation will be claimable by users. False if not allowed to claim.
+
+`daily_reset_hour` - The hour to reset the daily
+
+`daily_lootbox_bronze_rate` - % to get a bronze lootbox from daily (1 = 100%)
+
+`daily_lootbox_silver_rate` - % to get a silver lootbox from daily (0.5 = 50%)
+
+`daily_lootbox_gold_rate` - % to get a gold lootbox from daily (0.25 = 25%)
+
+`daily_lootbox_legendary_rate` - % to get a legendary lootbox from daily (0.1 = 10%)
+
 `lootbox_pokemon_limit` - the number of pokemon you can obtain from a lootbox
 
 `lootbox_bronze_rate` - % to get a bronze lootbox (0.1 = 10%)
