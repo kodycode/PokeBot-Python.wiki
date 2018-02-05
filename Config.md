@@ -6,9 +6,9 @@ In the config_template.json, you're given variables you can set up.
 
 `admin_list` - Contains user id's to have access to admin commands
 
-`compensation_list` - Contains what compensations to give to user in either pokemon or lootbox form
+`gift_list` - Contains what gifts to give to users in either pokemon or lootbox form
 
-`compensation` - If true, compensation will be claimable by users. False if not allowed to claim.
+`gift` - If true, gift will be claimable by users. False if not allowed to claim.
 
 `daily_reset_hour` - The hour to reset the daily
 
