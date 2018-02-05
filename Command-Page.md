@@ -10,7 +10,7 @@ Type `!daily` or `!d` to get a lootbox and a daily token.
 
 The bot owner can give out gifts to the users within the server (See [config page](https://github.com/kodycode/PokeBot-Python/wiki)).
 
-On the user's part, to claim their compensation, type `!compensation.`
+On the user's part, to claim their compensation, type `!gift.`
 
 ## Catching pokemon
 
