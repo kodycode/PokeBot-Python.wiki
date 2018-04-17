@@ -36,7 +36,7 @@ If you have specific forms of a pokemon, you're able to fuse all these forms in 
 
 For pokemon with more than 5 forms, you can simply just fuse 5 types of the pokemon to get the original.
 
-`i.e. p.fuse arceus arceus-dark arceus-bug arceus-water arceus-fire arceus-flying`
+`i.e. !fuse arceus arceus-dark arceus-bug arceus-water arceus-fire arceus-flying`
 
 (More than one of the same type can be used)
 
