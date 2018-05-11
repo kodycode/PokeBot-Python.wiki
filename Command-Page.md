@@ -6,6 +6,14 @@ Every **%** or **x** value is based on the default configs.
 
 Type `!daily` or `!d` to get a lootbox and a daily token.
 
+## Daily Token Shop
+
+![](https://puu.sh/Aku5d/e787b1d40f.png)
+
+To open up the daily token shop, simply type `p.shop i`
+
+To buy something from the shop, type `p.shop b <item number>
+
 ## Gift
 
 The bot owner can give out gifts to the users within the server (See [config page](https://github.com/kodycode/PokeBot-Python/wiki)).
