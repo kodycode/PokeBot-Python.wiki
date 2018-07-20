@@ -8,6 +8,8 @@ Type `!daily` or `!d` to get a lootbox and a daily token.
 
 ## Daily Token Shop
 
+(Had the bot prefix to `p.` at the time so disregard that for whatever prefix you choose)
+
 ![](https://puu.sh/Aku5d/e787b1d40f.png)
 
 To open up the daily token shop, simply type `!shop i`
