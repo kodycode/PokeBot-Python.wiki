@@ -10,9 +10,9 @@ Type `!daily` or `!d` to get a lootbox and a daily token.
 
 ![](https://puu.sh/Aku5d/e787b1d40f.png)
 
-To open up the daily token shop, simply type `p.shop i`
+To open up the daily token shop, simply type `!shop i`
 
-To buy something from the shop, type `p.shop b <item number>
+To buy something from the shop, type `!shop b <item number>`
 
 ## Gift
 
