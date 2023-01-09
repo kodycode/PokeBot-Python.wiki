@@ -10,7 +10,7 @@ In the config_template.json, you're given variables you can set up.
 
 `gift` - If true, gift will be claimable by users. False if not allowed to claim.
 
-`daily_reset_hour` - The hour to reset the daily
+`daily_reset_hour` - The hour to reset the daily command availability (i.e. 0 would be 12am where the user can use the daily command again)
 
 `daily_lootbox_bronze_rate` - % to get a bronze lootbox from daily (1 = 100%)
 
