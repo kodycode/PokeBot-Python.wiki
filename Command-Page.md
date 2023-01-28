@@ -49,9 +49,13 @@ You can exchange 5 pokemon for one with a **5x** shiny chance to be a shiny poke
 ## Lootboxes
 
 With each catch the trainer makes, they have a chance to get a lootbox. By default, the chances to get a lootbox is **10%**. Within that **10%**, you can get either a bronze, silver, gold, or legendary lootbox. To get a bronze lootbox is a **5%** chance, silver is **2.5%**, gold is **1.5%**, and legendary is **1%** (Again, default % values).
+
 A Bronze lootbox consists of - all pokemon except legendaries and ultra beasts
+
 A Silver lootbox consists of - all pokemon except ultra beasts
+
 A Gold lootbox consists of - all pokemon
+
 A Legendary lootbox consists of - only legendaries and ultra beasts
 
 To open a lootbox, simply type the `!open` or `!o` command and also specify the lootbox you want. You have 4 choices:<br>
