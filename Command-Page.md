@@ -16,12 +16,6 @@ To open up the daily token shop, simply type `!shop i`
 
 To buy something from the shop, type `!shop b <item number>`
 
-## Gift
-
-The bot owner can give out gifts to the users within the server (See [config page](https://github.com/kodycode/PokeBot-Python/wiki)).
-
-On the user's part, to claim their compensation, type `!gift.`
-
 ## Catching pokemon
 
 To catch a pokemon, type `!catch` or `!c`.
