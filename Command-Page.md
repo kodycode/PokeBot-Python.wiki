@@ -52,21 +52,17 @@ With each catch the trainer makes, they have a chance to get a lootbox. By defau
 
 A Bronze lootbox consists of - all pokemon except legendaries and ultra beasts
 
-A Silver lootbox consists of - all pokemon except ultra beasts
+A Silver lootbox consists of - all pokemon
 
-A Gold lootbox consists of - all pokemon
-
-A Legendary lootbox consists of - only legendaries and ultra beasts
+A Gold lootbox consists of - only legendaries and ultra beasts
 
 To open a lootbox, simply type the `!open` or `!o` command and also specify the lootbox you want. You have 4 choices:<br>
 **b** - bronze<br>
 **s** - silver<br>
 **g** - gold<br>
-**l** - legendary<br>
 
 An example of this command would be:
-`!open legendary` or
-`!o l`
+`!open gold`
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/open.gif?raw=true)
 
