@@ -93,12 +93,6 @@ To see the profile of a user, type `!profile` or `!p` along with the mention of 
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/profile.gif?raw=true)
 
-## Rankings
-
-To see top 10 rankings of trainers, type `!ranking`. By default it will rank the top 10 users with the most pokemon. It also has the option of ranking users with the most legendaries, ultra beasts, or shinies by simply entering the choices `l`, `u`, or `s` after the command.
-
-![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/ranking.gif?raw=true)
-
 ## Displaying gifs
 
 To display a gif, simply just type `!gif` followed by the name of the pokemon. If you wanna see the shiny version of the pokemon, simply add an 's' a space after specifying the pokemon name.
