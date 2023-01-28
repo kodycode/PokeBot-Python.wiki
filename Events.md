@@ -22,7 +22,7 @@ I've implemented a **Happy Hour Event** which is supposed to cut down the cooldo
 
 # Night Vendor Event (inspired by Black Desert Online)
 
-The Night Vendor event is an event where a merchant comes to offer you a trade for one of their pokemon for an x number of pokemon from you depending what you set for the `num_pkmn_to_trade` field in events.json. You're also able to re-roll the trade if you don't like what the Night Vendor has to offer. Ideally this Night Vendor is suppose to offer you a higher rate to get a shiny pokemon, but that's up to you when you set it up for your server. Refer to the image below for commands on how to communicate with the night vendor, or use the `!help` menu.
+The Night Vendor event is an event where a merchant comes to offer you a trade for one of their pokemon for an x number of pokemon from you depending what you set for the `num_pkmn_to_trade` field in events.json. You're also able to re-roll the trade if you don't like what the Night Vendor has to offer. Ideally this Night Vendor is suppose to offer you a higher rate to get a shiny pokemon, but that's up to you when you set it up for your server. Refer to the below for commands on how to communicate with the night vendor, or use the `!help` menu.
 
 `event` - if you want the event on, set this to `true`
 
