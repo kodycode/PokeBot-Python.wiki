@@ -1,41 +1,19 @@
-In the config_template.json, you're given variables you can set up. 
+In the home directly lies the `bot_config.json`. This file contains two keys:
 
-`cmd_prefix` - Allows you to set the command prefix you wish to use for your bot
+`cmd_prefix` - field to set the command prefix to be
 
-`token` - Discord bot token to input
+`token` - where to enter your bot token into
 
-`admin_list` - Contains user id's to have access to admin commands
+## Data Folder
 
-`gift_list` - Contains what gifts to give to users in either pokemon or lootbox form
+In this folder lies the main configs for PokeBot. Going down by order alphabetical order of files, you have:
 
-`gift` - If true, gift will be claimable by users. False if not allowed to claim.
+`events.json` - see [Events Page](https://github.com/kodycode/PokeBot-Python/wiki/Events) for details
 
-`daily_reset_hour` - The hour to reset the daily command availability (i.e. 0 would be 12am where the user can use the daily command again)
+`legendary_pkmn.json` - Keeps a list of Legendary Pokemon that you can add/remove
 
-`daily_lootbox_bronze_rate` - % to get a bronze lootbox from daily (1 = 100%)
+`pokeballs.json` - Keeps a list of emojis to use as Pokeballs when capturing a Pokemon. You can use the pokeballs in the assets folder uploaded to a server of your own that the bot exists in, or use your own customs server emojis. Refer to [this post](https://stackoverflow.com/questions/62844658/discord-bot-embedding-custom-emote-js#:~:text=Go%20to%20your%20server%20where,as%20where%20the%20emote%20is.) to make sense of adding emojis into the list. If you look at `pokeballs_example.json`, the default values in this file are what exists in my server and won't work since your bot isn't in my server to use these emojis. However, this file is here to show how this list should look like.
 
-`daily_lootbox_silver_rate` - % to get a silver lootbox from daily (0.5 = 50%)
+`trainers.json` - Keeps a record of all trainers and their progress
 
-`daily_lootbox_gold_rate` - % to get a gold lootbox from daily (0.25 = 25%)
-
-`daily_lootbox_legendary_rate` - % to get a legendary lootbox from daily (0.1 = 10%)
-
-`lootbox_pokemon_limit` - the number of pokemon you can obtain from a lootbox
-
-`lootbox_bronze_rate` - % to get a bronze lootbox (0.1 = 10%)
-
-`lootbox_silver_rate` - % to get a silver lootbox (0.05 = 5%)
-
-`lootbox_gold_rate` - % to get a gold lootbox (0.025 = 2.5%)
-
-`lootbox_legendary_rate` - % to get a legendary lootbox(0.01 = 1%)
-
-`cooldown_seconds` - number of seconds to wait before you can catch another pokemon
-
-`shiny_rate` - % to get a shiny pokemon (0.0002 = 0.02%)
-
-`shiny_hatch_multiplier` - the number of times to multiply the shiny_rate when hatching an egg
-
-`shiny_exchange_multiplier` - the number of times to multiply the shiny_rate when exchanging pokemon
-
-`shiny_lootbox_multiplier` - the number of times to multiply the shiny_rate when opening a lootbox
+`ultra_beasts.json` - Keeps a list of all existing Ultra Beasts that you can add/remove
