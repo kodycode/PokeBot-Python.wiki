@@ -109,7 +109,7 @@ To display a gif, simply just type `!gif` followed by the name of the pokemon. I
 
 There exists 4 admin commands that an admin can do. In order to use these commands, you must be assigned the `PokeBot Admin` role. This command is not open for use by regular users and is hidden from the help command.
 
-`give <discord_user_id (i.e. 77192391273927)> <pkmn_name> <shiny (specify 's' if you want to give a shiny pokemon)` - Gives a pokemon to a trainer
+`give <discord_user_id (i.e. 77192391273927)> <pkmn_name> <shiny (specify 's' if you want to give a shiny pokemon)>` - Gives a pokemon to a trainer
 
 `delete <discord_user_id (i.e. 77192391273927)> <pkmn_name (to delete a shiny pokemon from a trainer's inventory, specify (shiny) in front of the pokemon name i.e. (shiny)totodile)>` - Deletes a pokemon from the trainer's inventory
 
