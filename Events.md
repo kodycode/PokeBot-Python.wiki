@@ -1,41 +1,45 @@
-I've created an events.json file where you can store events into, and I've created a `pokemon_event.py` file to add code for your event. You also have to edit `pokemon_functionality.py` to the `_load_event()` function to load the custom event you made, as well as any other necessary changes depending on the scope of your event.
+Underneath the `data/` folder lies an `events.json` file that implement the `Happy Hour Event` and the `Night Vendor Event`. Under `events/`, lies two their event implementation.
 
-This is recommended for people with knowledge of Python.
-
-If you have a text channel called `#pokemon`, you can receive the following event notifications.
+If you have a text channel called `#event`, you can receive the following event notifications.
 
 # Happy Hour Event
 
-I've implemented a **Happy Hour Event** which is supposed to cut down the cooldown by half (by default) and also multiply the shiny pokemon rate by an x multiplier.
+![Screenshot 2023-02-01 at 1 51 44 AM](https://user-images.githubusercontent.com/13345899/215972151-a2333285-de04-404c-b9be-104886330a2d.png)
 
-`event` - if you want the event on, set this to `true`
+I've implemented a **Happy Hour Event** which is supposed to cut down the cooldown by half (by default) and also multiply the shiny pokemon rate by an x multiplier. In the events.json file lies its properties:
 
-`event_start_hour` - the time in a 24-hour clock to start the event. By default it starts at 20, which is 8pm local time
+`is_event_enabled` - if you want the event enabled, set this to `true`
 
-`duration` - duration of the event in seconds. By default it's 3600, which is 1-hour long
+`event_start_hour` - the time in a 24-hour clock to start the event. By default it starts at 20, which is 8pm EST
 
-`cooldown_divider` - the number to divide the cooldown by. By default it's 2, so it will half the cooldown you set in your `config.json`
+`event_end_hour` - the time in a 24-hour clock to end the event. By default it ends at 21, which is 9pm EST
 
-`shiny_rate_multiplier` - The multiplier to multiply the shiny rate by
+`catch_cooldown_modifier` - the number to divide the cooldown by. By default it's 2, so it will half the cooldown you set in your `config.json`
 
-![](https://puu.sh/z6CqP/379f44ad8b.png)
+`shiny_rate_modifier` - The multiplier to multiply the shiny catch rate by. By default it's 3, so it'll multiply the odds by 3
 
 # Night Vendor Event (inspired by Black Desert Online)
 
-The Night Vendor event is an event where a merchant comes to offer you a trade for one of their pokemon for an x number of pokemon from you depending what you set for the `num_pkmn_to_trade` field in events.json. You're also able to re-roll the trade if you don't like what the Night Vendor has to offer. Ideally this Night Vendor is suppose to offer you a higher rate to get a shiny pokemon, but that's up to you when you set it up for your server. Refer to the below for commands on how to communicate with the night vendor, or use the `!help` menu.
+![Screenshot 2023-02-01 at 1 54 58 AM](https://user-images.githubusercontent.com/13345899/215972691-e8e825ef-ea4c-42f0-8410-f2bef4e32ecf.png)
 
-`event` - if you want the event on, set this to `true`
+The Night Vendor event is an event where a merchant comes to offer you a trade for one of their pokemon for any random pokemon. You're also able to re-roll the trade if you don't like what the Night Vendor has to offer. Ideally this Night Vendor is suppose to offer you a higher rate to get a shiny pokemon (by default, a 10% chance with the shiny_roll_rate_modifier set to 500), but that's up to you when you set it up for your server. Refer to the below for commands on how to communicate with the night vendor, or use the `!help` menu.
+
+### Commands:
+
+`!nv`- Displays what the night vendor wants to trade
+
+`!nvtrade` - Re-rolls what the night vendor has to offer
+
+`!nvroll` - Confirms the night vendor trade
+
+### Event configs:
+
+`is_event_enabled` - if you want the event enabled, set this to `true`
 
 `event_start_hour` - the time in a 24-hour clock to start the event. By default it starts at 21, which is 9pm local time
 
-`duration` - duration of the event in seconds. By default it's 21600, which is 6-hours long
+`event_end_hour` - the time in a 24-hour clock to end the event. By default it ends at 3, which is 4am EST
 
-`shiny_rate_multiplier` - The multiplier to multiply the shiny rate by
+`shiny_roll_rate_modifier` - The multiplier to multiply the shiny catch rate by. By default, it's 500.
 
-`trade_limit` - the number of times a trainer is allowed to make a trade with the night vendor
-
-`reroll_count` - the number of times that a trainer is allowed to re-roll what the vendor has to trade
-
-`num_pkmn_to_trade` - number of pokemon the vendor wants from you
-
-![](https://puu.sh/z9aZE/cec0f5b6d4.png)
+`reroll_count` - the number of times that a trainer is allowed to re-roll what the vendor has to trade. By default, it's 5.
