@@ -6,15 +6,17 @@ Every **%** or **x** value is based on the default configs.
 
 Type `!daily` or `!d` to get a lootbox and a daily token.
 
+![Screenshot 2023-02-01 at 1 28 34 AM](https://user-images.githubusercontent.com/13345899/215968233-d7cde500-1a7f-4b36-a3c5-8984c409b634.png)
+
 ## Daily Token Shop
 
-(Had the bot prefix to `p.` at the time so disregard that for whatever prefix you choose)
+To open up the daily token shop, simply type `!shop`
 
-![](https://puu.sh/Aku5d/e787b1d40f.png)
+![Screenshot 2023-02-01 at 1 29 14 AM](https://user-images.githubusercontent.com/13345899/215968308-f6ef3fc7-50f9-4436-b7d2-05d7824c0ccd.png)
 
-To open up the daily token shop, simply type `!shop i`
+To buy something from the shop, type `!buy <item_number_from_daily_shop_menu>`
 
-To buy something from the shop, type `!shop b <item number>`
+![Screenshot 2023-02-01 at 1 30 24 AM](https://user-images.githubusercontent.com/13345899/215968458-0d6217aa-103c-4a6f-9611-ac45a8749b8f.png)
 
 ## Catching pokemon
 
@@ -27,6 +29,8 @@ If you make a text channel called `#special`, you can have trainers who've caugh
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch_legendary.gif?raw=true)
 
 With shiny pokemon, create a text channel called `#shiny`.
+
+![Screenshot 2023-02-01 at 1 31 31 AM](https://user-images.githubusercontent.com/13345899/215968657-8117417c-bab5-4490-be22-3db629bf1363.png)
 
 ## Hatching pokemon
 
@@ -50,15 +54,15 @@ A Silver lootbox consists of - all pokemon
 
 A Gold lootbox consists of - only legendaries and ultra beasts
 
-To open a lootbox, simply type the `!open` or `!o` command and also specify the lootbox you want. You have 4 choices:<br>
-**b** - bronze<br>
-**s** - silver<br>
-**g** - gold<br>
+To open a lootbox, simply type the `!open` or `!o` command and also specify the lootbox you want. You have 3 choices:
+`bronze`
+`silver`
+`gold`
 
 An example of this command would be:
 `!open gold`
 
-![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/open.gif?raw=true)
+![Screenshot 2023-02-01 at 1 35 11 AM](https://user-images.githubusercontent.com/13345899/215969212-6f5c2c31-192d-4946-934d-5be04bc16bf2.png)
 
 Lootboxes also come with a **4x** shiny chance.
 
