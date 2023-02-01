@@ -17,3 +17,13 @@ In this folder lies the main configs for PokeBot. Going down by order alphabetic
 `trainers.json` - Keeps a record of all trainers and their progress
 
 `ultra_beasts.json` - Keeps a list of all existing Ultra Beasts that you can add/remove
+
+## Data/Configs Folder
+
+`daily_shop_config.json` - Contains a `daily_redemption_reset_hour` to set the hour at which the daily resets (0 = 12am), and a `daily_shop_menu` field that contains item keys and a price of daily tokens they cost along with a description to describe the item.
+
+`general_config.json` - Contains a `catch_cooldown_seconds` field that just holds the value of the amount of seconds to have the catch cooldown at. By default its 600 seconds or 10 minutes.
+
+`lootbox_config.json` - Contains a `lootbox_pokemon_limit` field to set how much pokemon someone can get from a lootbox, as well as rate fields that modify at what thresholds can someone get bronze, silver, and gold lootboxes. By default, for daily lootbox claims its 50% for bronze, 25% for silver, and the other 10% for gold. For the rate of getting a lootbox from catching a pokemon, it's 10% for bronze, 5% for silver, and 1% for gold.
+
+`shiny_pkmn_rate_config.json` - Contains the rates for catching a shiny pokemon and the existing multipliers for getting one through the other features. By default, the shiny pokemon catch rate is 2%, and the multipliers for the other features are specified as mentioned on the commands page.
