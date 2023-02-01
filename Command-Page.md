@@ -18,6 +18,10 @@ To buy something from the shop, type `!buy <item_number_from_daily_shop_menu>`
 
 ![Screenshot 2023-02-01 at 1 30 24 AM](https://user-images.githubusercontent.com/13345899/215968458-0d6217aa-103c-4a6f-9611-ac45a8749b8f.png)
 
+To see how many tokens you have left, type `!tokens`
+
+![Screenshot 2023-02-01 at 1 38 52 AM](https://user-images.githubusercontent.com/13345899/215969865-fd214183-a7d8-4dc3-91a7-f870dd21fdca.png)
+
 ## Catching pokemon
 
 To catch a pokemon, type `!catch` or `!c`.
