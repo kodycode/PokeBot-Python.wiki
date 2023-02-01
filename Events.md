@@ -18,6 +18,8 @@ I've implemented a **Happy Hour Event** which is supposed to cut down the cooldo
 
 `shiny_rate_modifier` - The multiplier to multiply the shiny catch rate by. By default it's 3, so it'll multiply the odds by 3
 
+![Screenshot 2023-02-01 at 2 02 30 AM](https://user-images.githubusercontent.com/13345899/215974008-e81cdf6f-789c-4fce-a9d7-77a54a19e478.png)
+
 # Night Vendor Event (inspired by Black Desert Online)
 
 ![Screenshot 2023-02-01 at 1 54 58 AM](https://user-images.githubusercontent.com/13345899/215972691-e8e825ef-ea4c-42f0-8410-f2bef4e32ecf.png)
@@ -43,3 +45,6 @@ The Night Vendor event is an event where a merchant comes to offer you a trade f
 `shiny_roll_rate_modifier` - The multiplier to multiply the shiny catch rate by. By default, it's 500.
 
 `reroll_count` - the number of times that a trainer is allowed to re-roll what the vendor has to trade. By default, it's 5.
+
+![Screenshot 2023-02-01 at 2 02 38 AM](https://user-images.githubusercontent.com/13345899/215974053-bdda8c32-9ba2-4890-a858-c8d0f4a7ad53.png)
+
