@@ -104,3 +104,15 @@ To see the profile of a user, type `!profile` or `!p` along with the mention of 
 To display a gif, simply just type `!gif` followed by the name of the pokemon. If you wanna see the shiny version of the pokemon, simply add an 's' a space after specifying the pokemon name.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/gifs.gif?raw=true)
+
+## Admin Commands
+
+There exists 4 admin commands that an admin can do. In order to use these commands, you must be assigned the `PokeBot Admin` role. This command is not open for use by regular users and is hidden from the help command.
+
+`give <discord_user_id (i.e. 77192391273927)> <pkmn_name> <shiny (specify 's' if you want to give a shiny pokemon)` - Gives a pokemon to a trainer
+
+`delete <discord_user_id (i.e. 77192391273927)> <pkmn_name (to delete a shiny pokemon from a trainer's inventory, specify (shiny) in front of the pokemon name i.e. (shiny)totodile)>` - Deletes a pokemon from the trainer's inventory
+
+`giveloot <discord_user_id (i.e. 77192391273927)> <lootbox - (specify either 'bronze', 'silver', 'gold' to give)>` - Gives a lootbox to a trainer
+
+`deleteloot <discord_user_id (i.e. 77192391273927)> <lootbox - (specify either 'bronze', 'silver', 'gold' to give)>` - Deletes a lootbox from a trainer's inventory
