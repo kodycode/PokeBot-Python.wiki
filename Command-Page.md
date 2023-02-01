@@ -24,7 +24,7 @@ To see how many tokens you have left, type `!tokens`
 
 ## Catching pokemon
 
-To catch a pokemon, type `!catch` or `!c`.
+To catch a pokemon, type `!catch` or `!c`
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/catch.gif?raw=true)
 
@@ -41,6 +41,10 @@ With shiny pokemon, create a text channel called `#shiny`.
 When you get an egg, you're able to hatch it. To hatch a pokemon, type `!hatch` or `!h`. Going by the default settings, you have a **6x** chance of getting a shiny pokemon when you hatch a pokemon.
 
 ![test](https://github.com/kodycode/PokeBot-Python/blob/master/example_gifs/hatch.gif?raw=true)
+
+To see how many eggs you have, type `!eggs`
+
+![Screenshot 2023-02-01 at 1 42 39 AM](https://user-images.githubusercontent.com/13345899/215970561-73d85243-8c9b-4195-a249-b74c92262da8.png)
 
 ## Exchanging pokemon
 
