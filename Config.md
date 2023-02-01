@@ -26,4 +26,4 @@ In this folder lies the main configs for PokeBot. Going down by order alphabetic
 
 `lootbox_config.json` - Contains a `lootbox_pokemon_limit` field to set how much pokemon someone can get from a lootbox, as well as rate fields that modify at what thresholds can someone get bronze, silver, and gold lootboxes. By default, for daily lootbox claims its 50% for bronze, 25% for silver, and the other 10% for gold. For the rate of getting a lootbox from catching a pokemon, it's 10% for bronze, 5% for silver, and 1% for gold.
 
-`shiny_pkmn_rate_config.json` - Contains the rates for catching a shiny pokemon and the existing multipliers for getting one through the other features. By default, the shiny pokemon catch rate is 2%, and the multipliers for the other features are specified as mentioned on the commands page.
+`shiny_pkmn_rate_config.json` - Contains the rates for catching a shiny pokemon and the existing multipliers for getting one through the other features. By default, the shiny pokemon catch rate (shiny_pkmn_catch_rate) is 2%, and the multipliers for the other features are specified as mentioned on the commands page.
